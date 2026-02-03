@@ -1,10 +1,10 @@
-@Library("belajar-jenkins-shared-app") _
+@Library("belajar-jenkins-shared-app@main") _
 
 pipeline {
     agent any
 
     stages {
-        stage('Hello Word ') {
+        stage('Hello World') {
             steps {
                 script {
                     hello.Word()

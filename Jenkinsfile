@@ -1,4 +1,4 @@
-@Library("belajar-jenkins-shared-app@main") _
+@Library("belajar-jenkins@main") _
 
 pipeline {
     agent any
